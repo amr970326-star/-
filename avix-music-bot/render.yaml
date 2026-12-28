@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: avix-music-bot
+    runtime: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DEFAULT_LANGUAGE
+        value: ar
+      - key: VOICE_CHAT_ENABLED
+        value: "false"

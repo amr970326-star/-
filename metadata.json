@@ -1,0 +1,6 @@
+{
+  "name": "AVIX MUSIC",
+  "description": "ONE WORLD. ENDLESS POSSIBILITIES. — Luxury Telegram music bot architecture, live legal discovery simulator, fixed-identity now-playing card studio, admin panel, and downloadable Windows-ready Python project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
